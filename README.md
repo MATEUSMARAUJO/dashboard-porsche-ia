@@ -2,7 +2,7 @@
 
 Projeto da Aceleração AI Reports com Excel, GPT Agents e Claude Code (DIO).
 
-**Dashboard publicada:** (colar aqui o link do GitHub Pages)
+**Dashboard publicada:** https://mateusmaraujo.github.io/dashboard-porsche-ia/
 
 ## Perguntas de negócio
 1. Quais modelos mais vendem?
